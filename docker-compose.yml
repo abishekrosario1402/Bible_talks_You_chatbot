@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: bible-ai-postgres
+    environment:
+      POSTGRES_DB: bible_ai
+      POSTGRES_USER: bible_ai
+      POSTGRES_PASSWORD: bible_ai
+    ports:
+      - "5433:5432"
+    volumes:
+      - bible_ai_postgres:/var/lib/postgresql/data
+
+volumes:
+  bible_ai_postgres:
+
